@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+
+    <style>
+        .input-box {
+            display: flex;
+            background-color: white;
+            border-radius: 30px;
+            padding: 10px 15px;
+            margin: 12px;
+            width: 280px;
+            overflow: hidden;
+
+        }
+
+        .input-box input {
+            border: none;
+            outline: none;
+            background: white;
+            width: 100%;
+            font-size: 14px;
+            margin-left: 10px;
+        }
+
+        .buttn {
+            display: flex;
+            background-color: blue;
+            border-radius: 30px;
+            margin: 12px;
+            width: 310px;
+        }
+
+        .buttn button {
+            width: 280px;
+            border-radius: 20px;
+            border: none;
+            background-color: blue;
+            color: white;
+            padding: 0px;
+            margin: 10px;
+        }
+
+        h2 {
+            font-family: Arial, sans-serif;
+            color: #ffffff;
+            margin: 12px;
+        }
+
+        body {
+            background-image: url("../static/front.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: flex-end;
+            height: 100vh;
+            margin: 0;
+            padding-right: 14.5%;
+        }
+
+        fieldset {
+            border: none;
+            margin: 0px;
+            position: relative;
+        }
+    </style>
+
+</head>
+
+<body>
+    <fieldset>
+        <form action="/login" method="POST">
+            <h2>Get Started: </h2>
+            <div class="input-box">
+                <input type="text" name="username" placeholder="👤Username" required>
+            </div>
+
+            <div class="input-box">
+                <input type="password" name="password" placeholder="🔒︎Password" required>
+            </div>
+            <div class="buttn">
+                <button type="submit">Login</button>
+            </div>
+        </form>
+    </fieldset>
+</body>
+
+</html>
