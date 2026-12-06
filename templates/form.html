@@ -78,6 +78,9 @@
     <fieldset>
         <form action="/login" method="POST">
             <h2>Get Started: </h2>
+            {% if error %}
+            <p class="error">{{ error }}</p>
+            {% endif %}
             <div class="input-box">
                 <input type="text" name="username" placeholder="👤Username" required>
             </div>
