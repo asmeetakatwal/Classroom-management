@@ -32,7 +32,7 @@ A web-based Classroom Management System designed to organize classroom activitie
 7. Implemented role-based redirection for student and teacher accounts.
 8. Added session-based dashboard access restrictions.
 
-#### The individual classroom management features are still under development.
+**The individual classroom management features are still under development.**
 
 ## Setup and Run
 1. Install the required Python packages:
