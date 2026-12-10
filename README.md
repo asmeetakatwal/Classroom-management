@@ -13,7 +13,7 @@ A web-based Classroom Management System designed to organize classroom activitie
 
 <img width="1303" height="587" alt="image" src="https://github.com/user-attachments/assets/09d97c26-5465-4ee2-a7cc-0c46c982ff8b" />
 
-**Student dashboard**
+**Student Dashboard**
 
 <img width="1306" height="582" alt="image" src="https://github.com/user-attachments/assets/ecab9403-01af-401f-9a1e-31619ce83276" />
 
